@@ -4,8 +4,13 @@ Let's use this space to bulletpoint ideas of what we'd like to call our product 
 
 * So that the user can rate a tutorial profile;
 
-  * they should be able to save a tutorial
-    profile
+  * they should be able to create their own user profile
+
+  * they should be able to create/save a tutorial
+    profile >>>>>> TO BE DISCUSSED;
+
+      * Should this be a feature, or would it lead to a Wikipedia style method of
+        user community curation?
 
   * they should be able to leave a score out of 5 or 10
 
