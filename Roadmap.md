@@ -12,8 +12,6 @@ Let's use this space to bulletpoint ideas of what we'd like to call our product 
       * Should this be a feature, or would it lead to a Wikipedia style method of
         user community curation?
 
-      * Test test test
-
   * they should be able to leave a score out of 5 or 10
 
 * To find out more information, each tutorial should have a primary profile page
