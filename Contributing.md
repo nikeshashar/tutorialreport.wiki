@@ -10,22 +10,22 @@ To get started on the project locally, clone and bundle it.
 
 ## Workflow
 1. Choose a ticket.
-  * Having chosen a ticket, create a branch locally. The branch name should start with the number of the ticket/issue i.e.
-    `81-write-a-test`
+  Having chosen a ticket, create a branch locally. The branch name should start with the number of the ticket/issue i.e.
+  `81-write-a-test`
 2. Write a test.
-  * While we understand that not everyone writes using TDD, we insist on keeping a high level of test coverage in our
-    project. If you add new code, please write a test.
+  While we understand that not everyone writes using TDD, we insist on keeping a high level of test coverage in our
+  project. If you add new code, please write a test.
 3. Make sure the existing tests pass.
-  * Please make sure the existing tests pass
-4. Create a Pull Request
-  * Push your branch to our repo, and create a pull request. If you are ready for your code to be reviewed, please use
-    the `Code Review` flag. Your pull request will then be reviewed. In your Pull Request, please state your steps for QA-ing
-    your branch. This will make it clearer for those who review your pull request, and easier for you when you come to QA it.
+  Please make sure the existing tests pass
+4.Create a Pull Request
+  Push your branch to our repo, and create a pull request. If you are ready for your code to be reviewed, please use
+  the `Code Review` flag. Your pull request will then be reviewed. In your Pull Request, please state your steps for QA-ing
+  your branch. This will make it clearer for those who review your pull request, and easier for you when you come to QA it.
 5. Test your branch in our SandBox.
-  * Push your branch to our SandBox, and smoke test the application to make sure that everything still works as it should. Please also follow your own stated QA steps.
+  Push your branch to our SandBox, and smoke test the application to make sure that everything still works as it should. lease also follow your own stated QA steps.
 6. Merge your branch to master
-  * Once your tests pass, your code has been reviewed and your branch successfully tested on our SandBox, then you can merge
-    your branch to master.
+  Once your tests pass, your code has been reviewed and your branch successfully tested on our SandBox, then you can merge
+  your branch to master.
 
 ## Code of Conduct
 ###  Our Pledge
@@ -34,19 +34,21 @@ To get started on the project locally, clone and bundle it.
 ### Our Standards
   Examples of behavior that contributes to creating a positive environment include:
 
-  Using welcoming and inclusive language
-  Being respectful of differing viewpoints and experiences
-  Gracefully accepting constructive criticism
-  Focusing on what is best for the community
-  Showing empathy towards other community members
+  * Using welcoming and inclusive language
+  * Being respectful of differing viewpoints and experiences
+  * Gracefully accepting constructive criticism
+  * Focusing on what is best for the community
+  * Showing empathy towards other community members
+
   Examples of unacceptable behavior by participants include:
 
-  The use of sexualized language or imagery and unwelcome sexual attention or advances
-  Trolling, insulting/derogatory comments, and personal or political attacks
-  Public or private harassment
-  Publishing others' private information, such as a physical or electronic address, without explicit permission
-  Other conduct which could reasonably be considered inappropriate in a professional setting
-  Our Responsibilities
+  * The use of sexualized language or imagery and unwelcome sexual attention or advances
+  * Trolling, insulting/derogatory comments, and personal or political attacks
+  * Public or private harassment
+  * Publishing others' private information, such as a physical or electronic address, without explicit permission
+  * Other conduct which could reasonably be considered inappropriate in a professional setting
+
+### Our Responsibilities
   Project maintainers are responsible for clarifying the standards of acceptable behavior and are expected to take appropriate and fair corrective action in response to any instances of unacceptable behavior.
 
   Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct, or to ban temporarily or permanently any contributor for other behaviors that they deem inappropriate, threatening, offensive, or harmful.
