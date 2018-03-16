@@ -40,3 +40,5 @@ Each tutorial object will have a one to many relationship with the reviews
   * admin? >>> Those who are admins can add new tutorial objects
 
 Each user object will have a one to many relationship with reviews and with comments
+
+[[/images/schema_idea.jpeg|Schema Idea]]
