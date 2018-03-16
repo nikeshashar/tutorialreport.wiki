@@ -17,7 +17,7 @@ To get started on the project locally, clone and bundle it.
   project. If you add new code, please write a test.
 3. Make sure the existing tests pass.
   Please make sure the existing tests pass
-4. Create a Pull Request
+4. Create a Pull Request.
   Push your branch to our repo, and create a pull request. If you are ready for your code to be reviewed, please use
   the `Code Review` flag. Your pull request will then be reviewed. In your Pull Request, please state your steps for QA-ing
   your branch. This will make it clearer for those who review your pull request, and easier for you when you come to QA it.
