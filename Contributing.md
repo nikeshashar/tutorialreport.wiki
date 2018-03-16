@@ -22,8 +22,8 @@ To get started on the project locally, clone and bundle it.
   the `Code Review` flag. Your pull request will then be reviewed. In your Pull Request, please state your steps for QA-ing
   your branch. This will make it clearer for those who review your pull request, and easier for you when you come to QA it.
 5. Test your branch in our SandBox.
-  Push your branch to our SandBox, and smoke test the application to make sure that everything still works as it should. lease also follow your own stated QA steps.
-6. Merge your branch to master
+  Push your branch to our SandBox, and smoke test the application to make sure that everything still works as it should. Please also follow your own stated QA steps.
+6. Merge your branch to master.
   Once your tests pass, your code has been reviewed and your branch successfully tested on our SandBox, then you can merge
   your branch to master.
 
