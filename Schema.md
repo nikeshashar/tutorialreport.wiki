@@ -3,6 +3,8 @@ Welcome to the tutorialreport wiki!
 Let's have a think about what the schema for tutorialreport will look like.
 What kind of Objects do we want, and how should they relate to each other?
 
+## Current Schema
+
 * Tutorial Object
   * ID >>> primary key for reviews
   * tutorial_name
@@ -41,4 +43,10 @@ Each tutorial object will have a one to many relationship with the reviews
 
 Each user object will have a one to many relationship with reviews and with comments
 
+## Future Schema Ideas
+
 [[/images/schema_idea.jpeg|Schema Idea]]
+
+[[images/IMG_20180319_090743.jpg|Schema Idea]]
+
+[[images/IMG_20180319_090759.jpg|Schema Idea]]
